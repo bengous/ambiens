@@ -1,5 +1,3 @@
 {
-  "enabledPlugins": {
-    "chrome-devtools-mcp@chrome-devtools-plugins": true
-  }
+  "enabledPlugins": {}
 }
